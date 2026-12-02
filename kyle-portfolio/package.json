@@ -1,0 +1,8 @@
+{
+  "name": "kyle-valdez-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kyle Valdez data analyst portfolio with a built-in content editor (/admin).",
+  "engines": { "node": ">=18" }
+}

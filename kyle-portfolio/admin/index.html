@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Edit portfolio</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a href="/" class="brand" target="_blank" rel="noopener"><span class="badge">KV</span>Portfolio editor</a>
+      <div class="top-actions" id="top-actions" hidden>
+        <span id="status" class="status" role="status" aria-live="polite"></span>
+        <a href="/" target="_blank" rel="noopener" class="btn btn-ghost">View site</a>
+        <button type="button" id="save" class="btn btn-primary" disabled>Save changes</button>
+        <button type="button" id="logout" class="btn btn-ghost">Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="login" class="login card">
+      <h1>Sign in</h1>
+      <p class="muted">Enter the admin password to edit the portfolio.</p>
+      <form id="login-form">
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button type="submit" class="btn btn-primary">Sign in</button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <div id="editor" hidden>
+      <p class="hint">Edit anything below, then press <strong>Save changes</strong>. The live site updates about a minute after saving.</p>
+      <div id="sections"></div>
+    </div>
+  </main>
+
+  <script src="/assets/icons.js"></script>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
