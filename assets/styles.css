@@ -220,10 +220,6 @@ h1, h2, h3, p { margin: 0; }
   /* Skill chips */
   .chip { transition: background-color .2s ease, color .2s ease, transform .2s ease; }
   .chip:hover { background: #1F6B3E; color: #FFFFFF; transform: translateY(-2px); }
-  /* Experience: a gold bar slides in on the left */
-  .exp { position: relative; overflow: hidden; }
-  .exp::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--gold); transform: scaleY(0); transform-origin: top; transition: transform .35s cubic-bezier(.2,.8,.2,1); }
-  .exp:hover::before { transform: scaleY(1); }
   /* Buttons lift */
   .pill:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0,0,0,.18); opacity: 1; }
   .pill-ghost:hover { background: rgba(255,255,255,.10); border-color: #FFFFFF; }
