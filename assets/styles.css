@@ -197,3 +197,56 @@ h1, h2, h3, p { margin: 0; }
   .d2, .d4, .d6, .d8 { right: -60%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ============ Hover animations ============ */
+.highlight, .skill, .exp, .project, .edu > .card, .project-media > svg, .pill, .chip, .tile, .theme-toggle, .brand-badge, .project-media img, .nav-links a, .art-main, .art-donut, .art-tile {
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, background-color .25s ease, color .25s ease, border-color .25s ease;
+}
+@media (hover: hover) {
+  /* Cards lift and their shadow deepens */
+  .highlight:hover, .skill:hover, .exp:hover, .project:hover, .edu > .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 2px 4px rgba(14,40,24,.08), 0 14px 28px rgba(14,40,24,.14), 0 36px 64px rgba(14,40,24,.20);
+  }
+  /* Icon tiles fill green and pop slightly */
+  .highlight:hover .tile, .skill:hover .tile, .exp:hover .tile, .edu-item:hover .tile {
+    background: #1F4A2E; color: #E2C15A; transform: scale(1.08) rotate(-4deg);
+  }
+  /* Project screenshots zoom gently */
+  .project-media { position: relative; }
+  .project:hover .project-media img { transform: scale(1.06); }
+  .project:hover .project-media > svg { transform: scale(1.15); }
+  .project-link:hover { text-decoration: underline; }
+  /* Skill chips */
+  .chip { transition: background-color .2s ease, color .2s ease, transform .2s ease; }
+  .chip:hover { background: #1F6B3E; color: #FFFFFF; transform: translateY(-2px); }
+  /* Experience: a gold bar slides in on the left */
+  .exp { position: relative; overflow: hidden; }
+  .exp::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--gold); transform: scaleY(0); transform-origin: top; transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+  .exp:hover::before { transform: scaleY(1); }
+  /* Buttons lift */
+  .pill:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0,0,0,.18); opacity: 1; }
+  .pill-ghost:hover { background: rgba(255,255,255,.10); border-color: #FFFFFF; }
+  .pill-outline:hover { border-color: var(--green); }
+  .pill:active { transform: translateY(0); }
+  .theme-toggle:hover { transform: rotate(20deg); border-color: var(--green); }
+  .brand:hover .brand-badge { transform: rotate(-10deg) scale(1.06); }
+  /* Nav links: underline grows from the left */
+  .nav-links a { position: relative; padding: 4px 0; }
+  .nav-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+  .nav-links a:hover { color: var(--nav-text); opacity: 1; }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  /* Hero dashboard cards straighten up and float */
+  .hero-art:hover .art-main { transform: perspective(1200px) rotateY(-4deg) rotateX(2deg) translateY(-8px); }
+  .hero-art:hover .art-donut { transform: perspective(1000px) rotateY(4deg) rotateZ(-2deg) translateY(-6px); }
+  .hero-art:hover .art-tile { transform: rotate(0deg) scale(1.1); }
+}
+/* Animated bars in the hero card grow on hover */
+.art-bars i { transform-origin: bottom; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+@media (hover: hover) {
+  .hero-art:hover .art-bars i:nth-child(odd) { transform: scaleY(1.08); }
+  .hero-art:hover .art-bars i:nth-child(even) { transform: scaleY(.92); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
