@@ -2,7 +2,7 @@
   "site": {
     "name": "Kyle Valdez",
     "fullName": "Kyle Christian A. Valdez",
-    "headline": "Kyle A. Valdez",
+    "headline": "Kyle Christian A. Valdez",
     "role": "Data Analyst · I.T. Support Analyst",
     "intro": "Data analyst turning sales, inventory and operations data into dashboards and recommendations teams can act on.",
     "email": "valdezkyle20@gmail.com",
@@ -12,9 +12,21 @@
     "availability": "Open to data analyst roles and reporting projects."
   },
   "highlights": [
-    { "icon": "bar", "title": "Dashboards & reporting", "text": "Power BI, Excel and Google Sheets." },
-    { "icon": "table", "title": "Clean, validated data", "text": "Prepared so every report can be trusted." },
-    { "icon": "line", "title": "Actionable insights", "text": "Findings turned into clear next steps." }
+    {
+      "icon": "bar",
+      "title": "Dashboards & reporting",
+      "text": "Power BI, Excel and Google Sheets."
+    },
+    {
+      "icon": "table",
+      "title": "Clean, validated data",
+      "text": "Prepared so every report can be trusted."
+    },
+    {
+      "icon": "line",
+      "title": "Actionable insights",
+      "text": "Findings turned into clear next steps."
+    }
   ],
   "about": {
     "title": "Reliable data, clear decisions.",
@@ -24,10 +36,47 @@
     ]
   },
   "skills": [
-    { "icon": "bar", "title": "Analytics & BI", "items": ["Power BI", "Power Pivot", "Power Query", "Advanced Excel", "Google Sheets"] },
-    { "icon": "db", "title": "Data & Programming", "items": ["MySQL", "Java", "HTML", "CSS", "XML"] },
-    { "icon": "tool", "title": "I.T. Support", "items": ["Hardware troubleshooting", "Software troubleshooting", "Network troubleshooting"] },
-    { "icon": "users", "title": "Ways of Working", "items": ["Stakeholder communication", "Works under pressure", "Initiative", "Team leadership"] }
+    {
+      "icon": "bar",
+      "title": "Analytics & BI",
+      "items": [
+        "Power BI",
+        "Power Pivot",
+        "Power Query",
+        "Advanced Excel",
+        "Google Sheets"
+      ]
+    },
+    {
+      "icon": "db",
+      "title": "Data & Programming",
+      "items": [
+        "MySQL",
+        "Java",
+        "HTML",
+        "CSS",
+        "XML"
+      ]
+    },
+    {
+      "icon": "tool",
+      "title": "I.T. Support",
+      "items": [
+        "Hardware troubleshooting",
+        "Software troubleshooting",
+        "Network troubleshooting"
+      ]
+    },
+    {
+      "icon": "users",
+      "title": "Ways of Working",
+      "items": [
+        "Stakeholder communication",
+        "Works under pressure",
+        "Initiative",
+        "Team leadership"
+      ]
+    }
   ],
   "experience": [
     {
@@ -78,16 +127,50 @@
     }
   ],
   "projects": [
-    { "icon": "bar", "title": "Performance Dashboard", "tools": "Power BI · Excel", "description": "Cross-department performance tracking for Sales, Marketing and Operations.", "image": "", "link": "" },
-    { "icon": "funnel", "title": "Stock Allocation Reports", "tools": "Excel · Google Sheets · Nelsoft", "description": "Weekly reports that guided purchase orders and stock allocation.", "image": "", "link": "" },
-    { "icon": "pie", "title": "Sales Trend Analysis", "tools": "Excel · Power Query", "description": "Weekly and monthly sales analysis feeding procurement decisions.", "image": "", "link": "" }
+    {
+      "icon": "bar",
+      "title": "Performance Dashboard",
+      "tools": "Power BI · Excel",
+      "description": "Cross-department performance tracking for Sales, Marketing and Operations.",
+      "image": "",
+      "link": ""
+    },
+    {
+      "icon": "funnel",
+      "title": "Stock Allocation Reports",
+      "tools": "Excel · Google Sheets · Nelsoft",
+      "description": "Weekly reports that guided purchase orders and stock allocation.",
+      "image": "",
+      "link": ""
+    },
+    {
+      "icon": "pie",
+      "title": "Sales Trend Analysis",
+      "tools": "Excel · Power Query",
+      "description": "Weekly and monthly sales analysis feeding procurement decisions.",
+      "image": "",
+      "link": ""
+    }
   ],
   "education": [
-    { "degree": "BS Information Technology", "school": "STI College", "years": "2015 – 2019" }
+    {
+      "degree": "BS Information Technology",
+      "school": "STI College",
+      "years": "2015 – 2019"
+    }
   ],
   "training": [
-    { "title": "Effective Business Communication", "date": "Feb 2023" },
-    { "title": "Effective Business Writing", "date": "Mar 2023" },
-    { "title": "Advanced MS Excel Training", "date": "Mar 2023" }
+    {
+      "title": "Effective Business Communication",
+      "date": "Feb 2023"
+    },
+    {
+      "title": "Effective Business Writing",
+      "date": "Mar 2023"
+    },
+    {
+      "title": "Advanced MS Excel Training",
+      "date": "Mar 2023"
+    }
   ]
 }
